@@ -4,7 +4,7 @@
   "name": "Zen Browser",
   "description": "Fast and private web browser.",
   "version": "1.22b",
-  "image": "ghcr.io/containerpak/zen@sha256:e6a4abe570ac589f693a3bc2ad44ee101f5afc4a0de622c7c52d77cfd12489ed",
+  "image": "ghcr.io/containerpak/zen@sha256:5ec51d0b58c5989b1ba8a8410f5ccfd4e5ca595613e21ad817f4264ea8ff1088",
   "binaries": [
     "/usr/bin/zen"
   ],
